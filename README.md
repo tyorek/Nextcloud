@@ -18,3 +18,7 @@
       security reasons.
    3. Run docker-compose up -d in the same directory.
    4. Access your Nextcloud instance at the address you configured.
+
+## License
+
+The code and documentation in this repository are released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), a source-available license, unless a file or folder states otherwise.
